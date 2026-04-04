@@ -16,11 +16,10 @@ O projeto foi desenvolvido em **1 dia**, com o objetivo de praticar desenvolvime
 
 ## 📸 Screenshots
 
-### Tela Principal
-![Tela principal](./assets/screen1.png)
-
-### Menu de Listas
-![Menu lateral](./assets/screen2.png)
+<p align="center">
+  <img src="./assets/images/screen1.png" width="220" />
+  <img src="./assets/images/screen2.png" width="220"/>
+</p>
 
 
 ## 📲 Como baixar o app
