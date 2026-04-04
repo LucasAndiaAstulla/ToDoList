@@ -1,50 +1,65 @@
-# Welcome to your Expo app 👋
+# ✅ TodoList App
+Um aplicativo simples e eficiente de lista de tarefas (To-Do List), desenvolvido com foco em produtividade diária.
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+## 📱 Sobre o projeto
+Este aplicativo permite criar e gerenciar listas de tarefas de forma prática, com suporte a múltiplas listas e um sistema inteligente de reset diário.
+O projeto foi desenvolvido em **1 dia**, com o objetivo de praticar desenvolvimento mobile e entregar uma solução funcional e intuitiva.
 
-## Get started
 
-1. Install dependencies
+## 🚀 Funcionalidades
+- ✔️ Criar tarefas em formato checklist
+- 🗂️ Criar múltiplas listas
+- 🧭 Menu lateral para navegação entre listas
+- 🔄 Opção de reset automático diário
+- 🗑️ Remover tarefas facilmente
+- 🌙 Interface simples e intuitiva
 
-   ```bash
-   npm install
-   ```
+## 📸 Screenshots
 
-2. Start the app
+### Tela Principal
+![Tela principal](./assets/screen1.png)
 
-   ```bash
-   npx expo start
-   ```
+### Menu de Listas
+![Menu lateral](./assets/screen2.png)
 
-In the output, you'll find options to open the app in a
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+## 📲 Como baixar o app
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+Você pode testar o aplicativo diretamente pelo Expo:
 
-## Get a fresh project
+👉 **[Baixar / Acessar o App](https://expo.dev/accounts/lucasandia/projects/ToDoList/builds/34404029-a228-4d3b-9f74-5baf9d047927)**
 
-When you're ready, run:
 
-```bash
-npm run reset-project
-```
+## 🛠️ Tecnologias utilizadas
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+- React Native
+- Expo
+- JavaScript
 
-## Learn more
+## 💡 Ideias e melhorias
 
-To learn more about developing your project with Expo, look at the following resources:
+Este projeto está aberto a sugestões!
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+Se você tiver alguma ideia de melhoria, funcionalidade nova ou encontrou algum problema:
 
-## Join the community
+- Abra uma **issue**
+- Ou entre em contato comigo pelo linkedin: www.linkedin.com/in/lucasandiaastulla
 
-Join our community of developers creating universal apps.
+Ficarei feliz em evoluir o app 🚀
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+## 📌 Objetivo
+
+Este projeto foi desenvolvido com fins de aprendizado e prática, buscando melhorar habilidades em:
+
+- Desenvolvimento mobile
+- Organização de código
+- Experiência do usuário (UX)
+- Uso para organização diária
+
+## 👨‍💻 Autor
+
+Desenvolvido por **Lucas Andia Astulla**
+
+## ⭐ Contribua
+
+Se você gostou do projeto, deixe uma estrela ⭐ no repositório!
